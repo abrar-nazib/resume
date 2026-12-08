@@ -1,0 +1,13 @@
+Subject: Application – Embedded Systems Engineer
+
+Dear Hiring Manager,
+
+I'm applying for the Embedded Systems Engineer role at Headless Technologies. I'm a Mechatronics Engineering graduate from RUET with hands-on experience in embedded Linux and firmware development.
+
+I've built a custom Yocto-based Linux distribution, written kernel drivers, and developed on-device applications using WebRTC and WebSockets. My work also covers STM32, ESP32, and Arduino-based firmware, Raspberry Pi and other embedded Linux boards, and I2C, SPI, UART, and CAN interfaces.
+
+I've attached my résumé and technical attachment. I'd welcome the chance to discuss how I can contribute to your IoT products.
+
+Best regards,
+Nazib Abrar
++8801952789398 | abrarnazib@gmail.com | github.com/abrar-nazib
